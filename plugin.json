@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "helvstack",
+  "displayName": "Helvstack",
+  "version": "1.0.0",
+  "description": "Deploy apps on Swiss infrastructure from Antigravity. Review a deployment plan, check the live app, and inspect releases in your Helvstack workspace.",
+  "logo": "assets/helvstack.svg",
+  "author": {
+    "name": "Elyze Solutions Sàrl",
+    "url": "https://helvstack.com/"
+  },
+  "homepage": "https://helvstack.com/docs/connect",
+  "repository": "https://github.com/ElyzeSolutions/helvstack-antigravity",
+  "keywords": ["deployment", "hosting", "switzerland"],
+  "suggestedPrompts": [
+    "Show me a Helvstack deployment plan for this repository.",
+    "List the Helvstack projects I can access.",
+    "Check whether my latest Helvstack deployment is live."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "deploy": {
+      "url": "https://console.helvstack.com/mcp"
+    }
+  }
+}
